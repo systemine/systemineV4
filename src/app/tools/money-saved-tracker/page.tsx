@@ -1,4 +1,3 @@
-
 "use client";
 
 import { useEffect, useMemo, useRef, useState } from "react";
@@ -707,7 +706,7 @@ export default function MoneySavedTracker() {
             <div className="mst-section-heading">
               <span className="mst-step">01</span>
               <div>
-                <h2>Let's establish your starting point.</h2>
+                <h2>Let&apos;s establish your starting point.</h2>
                 <p>
                   Tell us what you would usually spend. This becomes your
                   comparison baseline, not a target you have to meet.
@@ -842,7 +841,7 @@ export default function MoneySavedTracker() {
               <div className="mst-products-heading">
                 <div>
                   <span className="mst-kicker">YOUR TRACKING SETUP</span>
-                  <h2>Products you're tracking</h2>
+                  <h2>Products you&apos;re tracking</h2>
                   <p>Add another product whenever you need to. Your existing
                     entries and baseline history will remain intact.</p>
                 </div>
@@ -959,7 +958,7 @@ export default function MoneySavedTracker() {
                   <>
                     <h2>What would you rather spend on?</h2>
                     <p>
-                      A holiday, something you've been eyeing, a lovely dinner,
+                      A holiday, something you&apos;ve been eyeing, a lovely dinner,
                       or simply a little breathing room.
                     </p>
                   </>
@@ -1036,7 +1035,7 @@ export default function MoneySavedTracker() {
                   <label>
                     Date
                     <input type="date" value={entryDate} max={todayISO()} onChange={(e) => setEntryDate(e.target.value)} required />
-                    <small>You can enter a past date if you're logging retrospectively.</small>
+                    <small>You can enter a past date if you&apos;re logging retrospectively.</small>
                   </label>
                   {entryType === "purchase" && (
                     <label>
@@ -1051,7 +1050,7 @@ export default function MoneySavedTracker() {
                   {entryType === "skip" && (
                     <p className="mst-note-box">
                       A skipped purchase is recorded as a personal milestone.
-                      It won't be added to your savings total, which is calculated
+                      It won&apos;t be added to your savings total, which is calculated
                       from your baseline and actual purchases.
                     </p>
                   )}
@@ -1171,7 +1170,7 @@ export default function MoneySavedTracker() {
         <footer className="mst-footer">
           <div className="mst-footer-art">♡</div>
           <p>
-            Progress isn't always a straight line. Your numbers are information,
+            Progress isn&apos;t always a straight line. Your numbers are information,
             not a judgement.
           </p>
           <a href={WORKBOOK_URL} target="_blank" rel="noopener noreferrer">
@@ -1263,7 +1262,7 @@ function BaselineForm(props: BaselineFormProps) {
             How many cigarettes do you usually smoke per day?
             <input type="number" min="0" step="0.5" value={props.sticksPerDay} onChange={(e) => props.setSticksPerDay(e.target.value)} placeholder="e.g. 8" required />
           </label>
-          <small>We'll estimate your usual daily cost from these figures.</small>
+          <small>We&apos;ll estimate your usual daily cost from these figures.</small>
         </div>
       )}
 
@@ -1280,7 +1279,7 @@ function BaselineForm(props: BaselineFormProps) {
           </label>
           <small>
             Use the typical replacement period for the device, pod,
-            cartridge or e-liquid you're tracking.
+            cartridge or e-liquid you&apos;re tracking.
           </small>
         </div>
       )}
