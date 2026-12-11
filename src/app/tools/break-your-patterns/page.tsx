@@ -1041,7 +1041,7 @@ export default function BreakYourPatterns() {
               <span className="byp-kicker">
                 A LITTLE SPACE TO FIGURE THINGS OUT
               </span>
-              <h2>Let's look at one pattern.</h2>
+              <h2>Let&apos;s look at one pattern.</h2>
               <p>
                 There is no perfect answer here. Choose what feels closest,
                 and leave room for uncertainty.
@@ -1386,7 +1386,7 @@ export default function BreakYourPatterns() {
                   </div>
                 ) : (
                   <div className="byp-no-recommendations">
-                    <h3>Let's start with noticing.</h3>
+                    <h3>Let&apos;s start with noticing.</h3>
                     <p>
                       There is not enough structured information to suggest a
                       specific experiment yet. You can write a small
